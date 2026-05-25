@@ -1,0 +1,12 @@
+[package]
+name = "llm-prefix-match"
+version = "0.1.0"
+edition = "2021"
+description = "Check if LLM output matches expected prefix patterns for accept/reject gating"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/llm-prefix-match-rs"
+keywords = ["llm", "validation", "prefix", "guard", "agent"]
+categories = ["text-processing"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
