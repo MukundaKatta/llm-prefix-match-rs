@@ -1,0 +1,6 @@
+/target
+**/*.rs.bk
+*.log
+
+# This is a library crate; do not commit the lockfile.
+Cargo.lock
